@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "total_trades": 0,
+    "winning_trades": 0,
+    "losing_trades": 0,
+    "win_rate": 0.0,
+    "total_pnl": 0.0,
+    "max_drawdown": 0.0,
+    "sharpe_ratio": 0.0
+  },
+  "signals_count": 23,
+  "test_period": "2025-07-15 00:00:00 - 2025-07-16 23:55:00",
+  "test_data_file": "data/test_double_top_clear.csv"
+}

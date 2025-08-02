@@ -1,0 +1,15 @@
+{
+  "summary": {
+    "total_trades": 23,
+    "winning_trades": 23,
+    "losing_trades": 0,
+    "win_rate": 100.0,
+    "total_pnl": 122.99920771280995,
+    "initial_capital": 10000,
+    "final_capital": 10122.99920771281,
+    "return_percentage": 1.2299920771280994
+  },
+  "signals_count": 23,
+  "test_period": "2025-07-15 00:00:00 - 2025-07-16 23:55:00",
+  "test_data_file": "data/test_double_top_clear.csv"
+}
